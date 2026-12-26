@@ -1,0 +1,11 @@
+# Environment and secrets
+.env
+*.key
+*.pem
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Editor settings
+.vscode/

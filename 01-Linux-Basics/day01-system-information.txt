@@ -1,0 +1,19 @@
+=== SOC Analyst Lab - Day 01 ===
+Sun Dec 27 02:04:49 +06 2026
+ashra
+ 02:04:49 up 24 min,  1 user,  load average: 0.11, 0.07, 0.06
+ashra    pts/1        2026-12-27 01:53
+6.18.33.2-microsoft-standard-WSL2
+PRETTY_NAME="Ubuntu 26.04.1 LTS"
+NAME="Ubuntu"
+VERSION_ID="26.04"
+VERSION="26.04.1 LTS (Resolute Raccoon)"
+VERSION_CODENAME=resolute
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=resolute
+LOGO=ubuntu-logo
