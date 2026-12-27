@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mini SOC Dashboard</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #0f172a;
+            color: #f8fafc;
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        header {
+            margin-bottom: 35px;
+        }
+
+        h1 {
+            color: #38bdf8;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #94a3b8;
+        }
+
+        .status {
+            margin-top: 15px;
+            color: #22c55e;
+            font-size: 14px;
+        }
+
+        .dashboard {
+            display: grid;
+            grid-template-columns: repeat(
+                auto-fit,
+                minmax(200px, 1fr)
+            );
+            gap: 20px;
+        }
+
+        .card {
+            background: #1e293b;
+            border: 1px solid #334155;
+            padding: 25px;
+            border-radius: 12px;
+        }
+
+        .card h3 {
+            color: #94a3b8;
+            font-size: 15px;
+            margin-bottom: 18px;
+        }
+
+        .number {
+            font-size: 34px;
+            font-weight: bold;
+        }
+
+        .normal {
+            color: #38bdf8;
+        }
+
+        .critical {
+            color: #ef4444;
+        }
+
+        .high {
+            color: #f97316;
+        }
+
+        .medium {
+            color: #eab308;
+        }
+
+        .section {
+            margin-top: 35px;
+            background: #1e293b;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #334155;
+        }
+
+        .section h2 {
+            color: #38bdf8;
+            margin-bottom: 15px;
+        }
+
+        footer {
+            margin-top: 35px;
+            text-align: center;
+            color: #64748b;
+            font-size: 13px;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Mini SOC Dashboard</h1>
+
+        <p class="subtitle">
+            Security Operations Center | Monitoring Overview
+        </p>
+
+        <p class="status">
+            ● Dashboard Interface Running
+        </p>
+    </header>
+
+    <main>
+
+        <div class="dashboard">
+
+            <div class="card">
+                <h3>Total Security Events</h3>
+                <div class="number normal">
+                    {{ stats.total_events }}
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Critical Alerts</h3>
+                <div class="number critical">
+                    {{ stats.critical_alerts }}
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>High Alerts</h3>
+                <div class="number high">
+                    {{ stats.high_alerts }}
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Medium Alerts</h3>
+                <div class="number medium">
+                    {{ stats.medium_alerts }}
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Failed Login Attempts</h3>
+                <div class="number critical">
+                    {{ stats.failed_logins }}
+                </div>
+            </div>
+
+        </div>
+
+        <section class="section">
+            <h2>Security Monitoring</h2>
+            <p>
+                Welcome to your Mini SOC Analyst Lab.
+                Security monitoring and log analysis
+                features will be integrated in the next phase.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        Mini SOC Analyst Project | Learning & Portfolio Lab
+    </footer>
+
+</body>
+</html>
+

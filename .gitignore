@@ -1,4 +1,16 @@
-# Environment and secrets
+# Python Virtual Environment
+venv/
+.venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Environment Variables
+.env
+
+# Flask
+instance/# Environment and secrets
 .env
 *.key
 *.pem
